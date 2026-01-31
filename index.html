@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+    
+    <!-- Preconnect to Google Fonts for faster loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Async Google Fonts loading to prevent render blocking -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+    </noscript>
+    
+    <!-- DNS Prefetch for external resources -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    
+    <!-- TODO: Set the document title to the name of your application -->
+    <title>Alok Kumar - Web & Software Developer Portfolio</title>
+    <meta name="description" content="Alok Kumar - Web & Software Developer, CSE Student, and Hackathon Winner. Passionate about creating stunning websites and solving real-world problems through code." />
+
+    <!-- TODO: Update og:title to match your application name -->
+    <meta property="og:title" content="Alok Kumar - Web & Software Developer Portfolio" />
+    <meta property="og:description" content="Alok Kumar - Web & Software Developer, CSE Student, and Hackathon Winner." />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Structured Data (JSON-LD) for better SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alok Kumar",
+        "jobTitle": "Web & Software Developer",
+        "description": "CSE Student and Hackathon Winner passionate about creating stunning websites and solving real-world problems through code.",
+        "sameAs": [
+          "https://github.com/alokkumar",
+          "https://linkedin.com/in/alokkumar"
+        ],
+        "knowsAbout": ["Web Development", "Software Development", "React", "TypeScript", "JavaScript"],
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Computer Science Engineering"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
